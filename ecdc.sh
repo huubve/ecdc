@@ -15,7 +15,21 @@
 # 
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
+#
+# # Usage:
+# (r)age key files are expected in ${HOME}/.rg
+#
+# ecdc -n basenameofkeyfile filename will:
+# 	if it seems to be an age encryped file
+# 	then
+#		decrypt the file using the private key in ~/.rg/${2}.k (the "identity" in (r)age terminology)
+#	else
+#		encrypt the file using the public key in ~/.rg/${2}.r  (the "receiver"in (r)age terminology)
+#	fi
+#
+#
+# Notice that this scrip might tempt you into sloppy management (security/non-disclosure procedures) of your keys.
+# Do not be tempted. Do proper key mnagement
 
 ME=${0##*/}
 
